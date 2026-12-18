@@ -4244,6 +4244,7 @@
   "018d937f-5c62-73a3-bf85-3dce4bd5eb04|steam|749": "2026-12-18T00:35:41.327821+00:00",
   "018d937f-5c68-72de-a918-7d7cc3826df1|epicgamestore|399": "2026-11-27T23:28:16.971791+00:00",
   "018d937f-5c6a-73fb-b7e8-aa4acbb844bb|steam|3639": "2026-11-06T00:30:18.855259+00:00",
+  "018d937f-5c6a-73fb-b7e8-aa4acd57ea35|epicgamestore|749": "2026-12-18T17:44:57.928350+00:00",
   "018d937f-5c6a-73fb-b7e8-aa4acd57ea35|steam|854": "2026-12-04T09:41:58.452444+00:00",
   "018d937f-5c70-7304-b0fd-490c637a583c|steam|5984": "2026-12-17T19:45:49.306266+00:00",
   "018d937f-5c70-7304-b0fd-490c637a583c|steam|6782": "2026-11-13T01:49:44.160689+00:00",
@@ -5107,6 +5108,7 @@
   "018d937f-730d-7049-b902-a9af3bc28e27|steam|1114": "2026-11-06T00:06:20.826114+00:00",
   "018d937f-7330-7373-b547-1af2615c4123|steam|2349": "2026-12-08T04:24:34.127076+00:00",
   "018d937f-7334-7084-98bf-4d617da94b83|steam|2106": "2026-11-06T00:06:20.826114+00:00",
+  "018d937f-7338-7088-b795-eef79c84f194|epicgamestore|413": "2026-12-18T17:44:57.928350+00:00",
   "018d937f-7338-7088-b795-eef79c84f194|steam|759": "2026-12-04T09:41:58.452444+00:00",
   "018d937f-7341-70e4-b726-9db675bc91b6|steam|1499": "2026-11-27T01:44:31.953863+00:00",
   "018d937f-7348-71fc-96fe-4afb880c3d40|steam|329": "2026-12-08T04:24:34.127076+00:00",
@@ -6945,12 +6947,14 @@
   "gratis|epicgamestore|mazetheamazinglabyrinth": "2026-11-06T00:30:18.855259+00:00",
   "gratis|epicgamestore|mountainracing": "2026-11-06T00:30:18.855259+00:00",
   "gratis|epicgamestore|mytimeatsandrock": "2026-12-17T19:45:49.306266+00:00",
+  "gratis|epicgamestore|plateup": "2026-12-18T17:44:57.928350+00:00",
   "gratis|epicgamestore|quiztopiatheultimatetrivia": "2026-11-06T00:30:18.855259+00:00",
   "gratis|epicgamestore|skullandbonesdeluxeedition": "2026-12-11T05:53:00.834763+00:00",
   "gratis|epicgamestore|strangeantiquities": "2026-12-03T17:19:19.772102+00:00",
   "gratis|epicgamestore|superkidsracingminiedition": "2026-11-06T00:30:18.855259+00:00",
   "gratis|epicgamestore|zi": "2026-12-08T04:24:34.127076+00:00",
   "gratis|steam|callofjuarezgunslinger": "2026-12-09T20:58:38.251062+00:00",
+  "gratis|steam|vampireparty": "2026-12-18T17:44:57.928350+00:00",
   "incluso|ps:EB0236-PPSA28336_00-STALKER2UA000000": "2026-11-06T00:33:05.049872+00:00",
   "incluso|ps:EB0324-PPSA21703_00-0027916840515656": "2026-11-06T00:33:05.049872+00:00",
   "incluso|ps:EB1674-PPSA28209_00-MINDSEYESTANDARD": "2026-11-06T00:33:05.049872+00:00",
@@ -10991,6 +10995,6 @@
   "xbox:C5KDXM27B23F|xboxstore|990": "2026-11-24T02:13:46.097834+00:00"
  },
  "inicializado": true,
- "ultimo_aviso_falha": "2026-11-06T00:30:18.855259+00:00",
+ "ultimo_aviso_falha": "2026-12-18T17:44:57.928350+00:00",
  "versao": 4
 }
