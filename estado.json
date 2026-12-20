@@ -6941,6 +6941,7 @@
   "gratis|epicgamestore|flotsam": "2026-11-06T00:06:20.826114+00:00",
   "gratis|epicgamestore|funtoonsworld": "2026-11-06T00:30:18.855259+00:00",
   "gratis|epicgamestore|gladiatorbladesoffury": "2026-11-06T00:30:18.855259+00:00",
+  "gratis|epicgamestore|graveyardkeeper": "2026-12-20T17:24:30.426821+00:00",
   "gratis|epicgamestore|highwaydriving": "2026-11-06T00:30:18.855259+00:00",
   "gratis|epicgamestore|idlechampionsoftheforgottenrealms": "2026-11-06T00:06:20.826114+00:00",
   "gratis|epicgamestore|julai": "2026-12-08T04:24:34.127076+00:00",
@@ -11015,6 +11016,6 @@
   "xbox:C5KDXM27B23F|xboxstore|990": "2026-11-24T02:13:46.097834+00:00"
  },
  "inicializado": true,
- "ultimo_aviso_falha": "2026-12-18T17:44:57.928350+00:00",
+ "ultimo_aviso_falha": "2026-12-20T17:24:30.426821+00:00",
  "versao": 4
 }
